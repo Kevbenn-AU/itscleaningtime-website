@@ -11,7 +11,7 @@
   var SERVICES = ['Regular home clean', 'Deep clean', 'Kitchen', 'Bathroom', 'Windows', 'Move-in', 'End-of-lease', 'Tricky job', 'Builders clean', 'Office / workplace', 'Commercial premises'];
   var SUBURBS = ['Carrum', 'Patterson Lakes', 'Chelsea', 'Bonbeach', 'Seaford', 'Somewhere nearby'];
   var FREQUENCIES = ['One-off', 'Ongoing', 'Not sure yet'];
-  var GREETING = "Imagine coming home to a clean kitchen, fresh floors, and a bedroom that feels like you just checked into a hotel. I\u2019m Big Kev. Tell me what you need. I\u2019ll start there.";
+  var GREETING = "G'day, Kev here! What do you need a hand with?";
 
   // Short pull-quotes for the rotating card in the hero (real Google reviews).
   var HERO_REVIEWS = [
